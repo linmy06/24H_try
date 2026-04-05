@@ -1,0 +1,4 @@
+{
+    "cortex-debug.armToolchainPath": "D:\\VScode plugin\\gcc-arm-none-eabi-10.3-2021.10-win32\\Arm-GNU-Toolchian\\bin",
+    "cortex-debug.openocdPath": "D:\\VScode plugin\\OpenOCD\\bin\\openocd.EXE"
+}
