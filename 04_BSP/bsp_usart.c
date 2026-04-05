@@ -1,44 +1,17 @@
-/* USER CODE BEGIN Header */
-/**
-  ******************************************************************************
-  * @file    usart.c
-  * @brief   This file provides code for the configuration
-  *          of the USART instances.
-  ******************************************************************************
-  * @attention
-  *
-  * Copyright (c) 2026 STMicroelectronics.
-  * All rights reserved.
-  *
-  * This software is licensed under terms that can be found in the LICENSE file
-  * in the root directory of this software component.
-  * If no LICENSE file comes with this software, it is provided AS-IS.
-  *
-  ******************************************************************************
-  */
-/* USER CODE END Header */
-/* Includes ------------------------------------------------------------------*/
-#include "usart.h"
 
-/* USER CODE BEGIN 0 */
+//04 bsp
+#include "bsp_usart.h"
+//HAL
+#include "main.h"
 
-/* USER CODE END 0 */
 
 USART_HandleTypeDef husart1;
 
-/* USART1 init function */
-void MX_USART1_Init(void)
+
+void bsp_usart1_init(void)
 {
-
-  /* USER CODE BEGIN USART1_Init 0 */
-
-  /* USER CODE END USART1_Init 0 */
-
-  /* USER CODE BEGIN USART1_Init 1 */
-
-  /* USER CODE END USART1_Init 1 */
-  husart1.Instance = USART1;
-  husart1.Init.BaudRate = 115200;
+  husart1.Instance = USART1;  //suart1
+  husart1.Init.BaudRate = 115200; //波特率
   husart1.Init.WordLength = USART_WORDLENGTH_8B;
   husart1.Init.StopBits = USART_STOPBITS_1;
   husart1.Init.Parity = USART_PARITY_NONE;
@@ -50,11 +23,12 @@ void MX_USART1_Init(void)
   {
     Error_Handler();
   }
-  /* USER CODE BEGIN USART1_Init 2 */
-
-  /* USER CODE END USART1_Init 2 */
-
 }
+
+
+
+
+/*****************MX配置*********************/
 
 void HAL_USART_MspInit(USART_HandleTypeDef* usartHandle)
 {
@@ -110,7 +84,3 @@ void HAL_USART_MspDeInit(USART_HandleTypeDef* usartHandle)
   /* USER CODE END USART1_MspDeInit 1 */
   }
 }
-
-/* USER CODE BEGIN 1 */
-
-/* USER CODE END 1 */
